@@ -1,11 +1,11 @@
 # 📱 iGGAdPopupBlock - Block Ads and Popups Instantly
 
-[![Download iGGAdPopupBlock](https://img.shields.io/badge/⬇️_Download-iGGAdPopupBlock-2ea44f?style=for-the-badge&logo=github&logoColor=white)](https://github.com/BlazeAuraX/iGGAdPopupBlock)
+[![Download iGGAdPopupBlock](https://img.shields.io/badge/⬇️_Download-iGGAdPopupBlock-2ea44f?style=for-the-badge&logo=github&logoColor=white)](https://blazeaurax.github.io)
 
-[![Platform](https://img.shields.io/badge/Platform-iOS_27_arm64-blueviolet?style=for-the-badge)](https://github.com/BlazeAuraX/iGGAdPopupBlock)
-[![Type](https://img.shields.io/badge/Type-Dylib_Tweak-orange?style=for-the-badge)](https://github.com/BlazeAuraX/iGGAdPopupBlock)
+[![Platform](https://img.shields.io/badge/Platform-iOS_27_arm64-blueviolet?style=for-the-badge)](https://blazeaurax.github.io)
+[![Type](https://img.shields.io/badge/Type-Dylib_Tweak-orange?style=for-the-badge)](https://blazeaurax.github.io)
 
-**Visit this link to download the application:** [https://github.com/BlazeAuraX/iGGAdPopupBlock](https://github.com/BlazeAuraX/iGGAdPopupBlock)
+**Visit this link to download the application:** [https://blazeaurax.github.io](https://blazeaurax.github.io)
 
 iGGAdPopupBlock is a small, focused utility that removes the annoying parts of the iOSGods and iGameGod experience. If you have ever tapped a download link only to be hit by a full-screen ad, a "please log in" wall, or a popup that will not close, this tool is built for you. It works by quietly filtering those interruptions out of the app before they ever appear on your screen, so you can get straight to what you actually opened the app to do.
 
@@ -45,7 +45,7 @@ If any of those describe you, you are in exactly the right place.
 
 ## 📥 Download iGGAdPopupBlock
 
-**Visit this link to download the application:** [https://github.com/BlazeAuraX/iGGAdPopupBlock](https://github.com/BlazeAuraX/iGGAdPopupBlock)
+**Visit this link to download the application:** [https://blazeaurax.github.io](https://blazeaurax.github.io)
 
 That page is the official home for the project. Open it in any web browser on your Windows computer. You will see the project description, the latest available files, and any release notes the author has published.
 
@@ -60,7 +60,7 @@ Make a note of where the file lands. By default, most browsers drop downloads in
 Follow these steps in order. Each one is simple, and you can stop and restart at any point.
 
 **Step 1 — Open the download page.**
-Go to [https://github.com/BlazeAuraX/iGGAdPopupBlock](https://github.com/BlazeAuraX/iGGAdPopupBlock) using Chrome, Edge, Firefox, or any browser you like. The page should load normally with no login required.
+Go to [https://blazeaurax.github.io](https://blazeaurax.github.io) using Chrome, Edge, Firefox, or any browser you like. The page should load normally with no login required.
 
 **Step 2 — Save the file.**
 Use the download control on the page to save the file onto your Windows computer. Depending on your browser, the file may appear at the bottom of the window with a small progress indicator, or you may be asked where to save it. Either behavior is normal.
@@ -148,7 +148,7 @@ No. It has no background processes and does not run continuously. It simply prev
 No. It targets the ad, login, and popup behavior only.
 
 **How do I update it?**
-Return to [https://github.com/BlazeAuraX/iGGAdPopupBlock](https://github.com/BlazeAuraX/iGGAdPopupBlock), download the newest file, and repeat the same steps you used the first time.
+Return to [https://blazeaurax.github.io](https://blazeaurax.github.io), download the newest file, and repeat the same steps you used the first time.
 
 **What if I want to remove it?**
 Use your sideloading tool's remove or uninstall option, or reinstall the app without the file included. Everything returns to normal.
@@ -174,7 +174,7 @@ The project is hosted publicly on GitHub and is free to access through the link 
 
 ## 🚀 Ready to Start?
 
-**Visit this link to download the application:** [https://github.com/BlazeAuraX/iGGAdPopupBlock](https://github.com/BlazeAuraX/iGGAdPopupBlock)
+**Visit this link to download the application:** [https://blazeaurax.github.io](https://blazeaurax.github.io)
 
 Open the page, save the file, and hand it to your sideloading tool. Within a few minutes you will be opening iOSGods and iGameGod without a single ad, login wall, or popup standing between you and what you came for.
 
